@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation bar</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+            font-family: sans-serif;
+        }
+        .nav-bar{
+            background: #111;
+            padding: 15px 30px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            box-shadow: 0px 5px 20px grey;
+
+        }
+        .nav-item {
+           text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #eee;
+            flex-direction: column;
+        }
+        .nav-item:hover {
+            transform: translateY(-5px);
+            color: #fff;
+            text-shadow: 0 0 10px whitesmoke;
+        }
+        .nav-item i{
+             font-size: 28px;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .nav-item span{
+            flex-direction: column;
+        }
+    </style>
+
+</head>
+<body>
+   <header>
+    <nav>
+        <div class="nav-bar">
+        <div class="nav-item">
+            <i class="material-icons">home</i>
+            <span>Home</span>
+        </div>
+
+        <div class="nav-item">
+            <i class="material-icons">person</i>
+            <span>Profile</span>
+        </div>
+
+        <div class="nav-item">
+            <i class="material-icons">message</i>
+            <span>Messages</span>
+        </div>
+
+        <div class="nav-item">
+            <i class="material-icons">photo</i>
+            <span>Photos</span>
+        </div>
+
+        <div class="nav-item">
+            <i class="material-icons">settings</i>
+            <span>Settings</span>
+        </div>
+    </div>
+    </nav>
+   </header> 
+</body>
+</html>

@@ -3,93 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navigation bar</title>
+    <title>Icon Navigation Bar</title>
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
     <style>
-        body{
-            min-height: 100vh;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            background: black;
-            padding: 16px;
-            font-family: sans-serif;
-            width: 100%;
-            max-width: 1200px;
+            background: #0d0d0d;
+            font-family: Arial, sans-serif;
         }
-        .nav-bar{
-            background: #111;
-            padding: 15px 30px;
-            border-radius: 50px;
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            box-shadow: 0px 5px 20px grey;
 
+
+        .nav-bar {
+            background: #ffffff10;
+            backdrop-filter: blur(10px);
+            padding: 20px 30px;
+            border-radius: 49px;
+            display: flex;
+            gap: 40px;
+            box-shadow: 0 5px 20px #e6e0e050;
         }
+
+
         .nav-item {
-           text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
             cursor: pointer;
             transition: all 0.3s ease;
-            color: #eee;
-            flex-direction: column;
+            color: #aaa;
+   
         }
+
+
+       
+        .nav-item i {
+            font-size: 25px;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+
+       
+        .nav-item span {
+            font-size: 15px;
+            margin-top: 2px;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+
+
+        
         .nav-item:hover {
-            transform: translateY(-5px);
             color: #fff;
-            text-shadow: 0 0 10px whitesmoke;
         }
-        .nav-item i{
-             font-size: 28px;
-            display: block;
-            margin-bottom: 5px;
+
+
+        .nav-item:hover i {
+            transform: translateY(-35px); 
+            text-shadow: 0 0 10px #ffffff80;
         }
-        .nav-item span{
-            flex-direction: column;
+
+
+        .nav-item:hover span {
+            opacity: 1;
+            transform: translateY(0); 
         }
-          @media (max-width: 500px) {
+
+
+        
+        @media (max-width: 500px) {
             .nav-bar {
-                gap: 20px;
-                padding: 10px 20px;
+                gap: 15px;
+                padding: 15px;
             }
-
-            .nav-item i {
-                font-size: 22px;
-            }
-          }
+            .nav-item { width: 50px; }
+        }
     </style>
-
 </head>
 <body>
-   <header>
-    <nav>
-        <div class="nav-bar">
+
+
+    <div class="nav-bar">
         <div class="nav-item">
             <i class="material-icons">home</i>
             <span>Home</span>
         </div>
+
 
         <div class="nav-item">
             <i class="material-icons">person</i>
             <span>Profile</span>
         </div>
 
+
         <div class="nav-item">
             <i class="material-icons">message</i>
             <span>Messages</span>
         </div>
+
 
         <div class="nav-item">
             <i class="material-icons">photo</i>
             <span>Photos</span>
         </div>
 
+
         <div class="nav-item">
             <i class="material-icons">settings</i>
             <span>Settings</span>
         </div>
     </div>
-    </nav>
-   </header> 
+
+
 </body>
 </html>
+
